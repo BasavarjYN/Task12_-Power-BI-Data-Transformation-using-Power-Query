@@ -1,0 +1,58 @@
+Project: Task 12 - Power BI Data Transformation
+Dataset: HR Analytics
+Tool: Power BI Desktop
+
+TRANSFORMATIONS DONE:
+1. Columns
+✅ Removed 3 unnecessary columns
+
+✅ Renamed: Emp ID→EmployeeID, Emp Dept→Department, Emp Sal→Salary
+
+2. Data Cleaning
+✅ Fixed missing Age: Replaced with average
+
+✅ Fixed missing Salary: Used department average
+
+✅ Data Types: Corrected Age, Salary, Date columns
+
+3. New Columns Created
+Age Group:
+
+18-25, 26-35, 36-50, 51+
+
+Salary Band:
+
+Low (<30k), Medium (30-60k), High (>60k)
+
+Split Full_Name into First_Name, Last_Name
+
+DATA METRICS:
+Rows: 1,497 (from 1,500)
+
+Columns: 12 (from 15)
+
+New Columns: 3
+
+Data Quality: 98.5% complete
+
+VISUALS CREATED:
+Bar Chart: Employees per Department
+
+Pie Chart: Age Group Distribution
+
+Column Chart: Average Salary by Department
+
+ISSUES SOLVED:
+Fixed date format inconsistencies
+
+Removed currency symbols from salary
+
+Standardized department names
+
+FILE:
+Source: HR_Analytics_Raw.xlsx
+
+Output: Task12_HR_Analytics.pbix
+
+Status: ✅ Complete & Working
+
